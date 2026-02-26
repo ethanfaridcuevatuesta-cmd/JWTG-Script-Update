@@ -1,0 +1,5 @@
+version=1.0
+
+dino1=Concavenator|3021
+dino2=Spinoceratops|4550
+dino3=Indominus Rex|9999
